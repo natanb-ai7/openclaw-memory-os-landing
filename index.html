@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OpenClaw Memory OS — Landing Page</title>
+  <style>
+    :root{
+      --bg:#f0eded;
+      --surface:#ffffff;
+      --ink:#1b1b1b;
+      --muted:#8c6f6f;
+      --primary:#548d8f;
+      --primary-dark:#4f6672;
+      --accent:#79a6a6;
+      --soft:#e6e1e1;
+      --warm:#f8d8c1;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.55}
+    .wrap{max-width:1040px;margin:0 auto;padding:24px 18px 46px}
+    .meta{color:var(--muted);font-size:12px;margin-bottom:14px}
+    .hero{
+      display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch;
+      background:linear-gradient(135deg, rgba(153,209,209,.35), rgba(248,216,193,.22));
+      border:1px solid var(--accent);border-radius:16px;padding:20px;
+      box-shadow:0 8px 24px rgba(79,102,114,.14)
+    }
+    .brand{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+    .logo{height:56px;width:auto;border-radius:8px;background:#fff;padding:5px;border:1px solid #ddd}
+    h1{font-size:42px;line-height:1.12;margin:8px 0 10px;color:var(--primary-dark)}
+    .sub{font-size:18px;color:#3b4b53;margin:0 0 14px}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-primary:hover{background:var(--primary-dark)}
+    .btn-ghost{border:1px solid var(--accent);color:var(--primary-dark);background:#fff}
+    .proof{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .pill{font-size:12px;border:1px solid #cfd8d8;background:#fff;padding:4px 9px;border-radius:999px;color:#4a6069}
+    .hero-card{background:#fff;border:1px solid #d8d8d8;border-radius:14px;overflow:hidden}
+    .hero-card img{width:100%;height:220px;object-fit:cover;display:block}
+    .hero-card .inner{padding:12px 14px}
+    .section{margin-top:24px;background:var(--surface);border:1px solid #ddd;border-radius:14px;padding:18px}
+    h2{font-size:24px;color:var(--primary-dark);margin:0 0 10px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{border:1px solid #e4e4e4;border-radius:12px;padding:12px;background:#fff}
+    .price{font-size:32px;font-weight:800;color:var(--primary-dark);margin:6px 0}
+    .popular{border:2px solid var(--primary);box-shadow:0 6px 18px rgba(84,141,143,.16)}
+    .popular .tag{display:inline-block;font-size:11px;font-weight:700;background:var(--primary);color:#fff;border-radius:999px;padding:3px 8px}
+    ul{margin:8px 0 0 18px}
+    .faq p{margin:9px 0}
+    .final-cta{background:linear-gradient(120deg, rgba(248,216,193,.33), rgba(153,209,209,.28));border:1px solid var(--accent)}
+    @media (max-width:860px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      h1{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="meta">For Natan Bresler · 2026-02-28</div>
+
+    <section class="hero">
+      <div>
+        <div class="brand">
+          <img class="logo" src="./youthful-glow-scrape/logo-yg.png" alt="Brand logo"/>
+          <strong style="color:#4f6672">OpenClaw Memory OS</strong>
+        </div>
+        <h1>Your OpenClaw doesn’t forget.<br/>Your system does.</h1>
+        <p class="sub">Set up a reliable memory and validation system once—so your assistant delivers consistent, executive-grade outputs every session.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#pricing">Get the Guide Now</a>
+          <a class="btn btn-ghost" href="#inside">See What’s Inside</a>
+        </div>
+
+        <div class="proof">
+          <span class="pill">45-minute quickstart</span>
+          <span class="pill">Templates included</span>
+          <span class="pill">7-day action-taker guarantee</span>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <img src="./youthful-glow-scrape/images_clean/img_03.jpg" alt="Premium look and feel"/>
+        <div class="inner">
+          <b>What changes after this guide:</b>
+          <ul>
+            <li>No more re-explaining preferences every session</li>
+            <li>Structured reports with consistent quality</li>
+            <li>Built-in validator gate before delivery</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="inside" class="section">
+      <h2>What’s inside</h2>
+      <div class="grid-3">
+        <div class="card">
+          <b>Memory Architecture</b>
+          <ul>
+            <li>Canonical file structure</li>
+            <li>Capture → Distill → Curate workflow</li>
+            <li>Weekly memory maintenance SOP</li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>Reliability Protocol</b>
+          <ul>
+            <li>Output contract templates</li>
+            <li>Validator PASS/FAIL gate</li>
+            <li>One-time vs recurring checks</li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>Operational Assets</b>
+          <ul>
+            <li>Paste-ready USER/MEMORY templates</li>
+            <li>Failure-mode runbooks</li>
+            <li>KPI dashboard for quality tracking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Who this is for</h2>
+      <ul>
+        <li>Founders/operators using OpenClaw for client-facing or executive reporting</li>
+        <li>Analysts who need consistent format + depth every single run</li>
+        <li>Teams frustrated by quality drift and “forgot your instruction” failures</li>
+      </ul>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Pricing</h2>
+      <div class="grid-3">
+        <div class="card">
+          <b>Starter</b>
+          <div class="price">$29</div>
+          <div>Guide PDF</div>
+          <ul>
+            <li>Core framework</li>
+            <li>Quickstart checklist</li>
+          </ul>
+          <p><a class="btn btn-ghost" href="#">Choose Starter</a></p>
+        </div>
+
+        <div class="card popular">
+          <span class="tag">Most Popular</span>
+          <b>Pro</b>
+          <div class="price">$79</div>
+          <div>Guide + templates + checklists</div>
+          <ul>
+            <li>All Starter content</li>
+            <li>Template pack</li>
+            <li>Validation prompt pack</li>
+          </ul>
+          <p><a class="btn btn-primary" href="#">Get Pro</a></p>
+        </div>
+
+        <div class="card">
+          <b>Operator</b>
+          <div class="price">$149/yr</div>
+          <div>Pro + updates + troubleshooting matrix</div>
+          <ul>
+            <li>All Pro content</li>
+            <li>Quarterly updates</li>
+            <li>Expanded failure library</li>
+          </ul>
+          <p><a class="btn btn-ghost" href="#">Choose Operator</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <h2>FAQ</h2>
+      <p><b>Is this beginner-friendly?</b><br/>Yes. You can implement the core system in under an hour, then layer advanced controls.</p>
+      <p><b>Will this work only for OpenClaw?</b><br/>It’s designed for OpenClaw first, but most reliability patterns generalize to other agent stacks.</p>
+      <p><b>What if I don’t see improvement?</b><br/>Use the 7-day action-taker guarantee. Implement checklist → no clear lift → full refund.</p>
+    </section>
+
+    <section class="section final-cta">
+      <h2>Stop losing quality to randomness.</h2>
+      <p>Install the system once, and ship high-quality outputs on repeat.</p>
+      <p><a class="btn btn-primary" href="#pricing">Download OpenClaw Memory OS</a></p>
+    </section>
+  </div>
+</body>
+</html>
